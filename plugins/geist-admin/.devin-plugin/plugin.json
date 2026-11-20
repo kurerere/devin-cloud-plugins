@@ -1,0 +1,6 @@
+{
+  "name": "geist-admin",
+  "version": "0.1.0",
+  "description": "Vercel Geist-styled admin/dashboard skill: real --ds-* design tokens extracted from vercel.com/geist, app-shell and data-grid recipes, page templates, and styling rules for Next.js + Tailwind v4 + shadcn/ui projects. Cloud-only.",
+  "platforms": ["cloud"]
+}

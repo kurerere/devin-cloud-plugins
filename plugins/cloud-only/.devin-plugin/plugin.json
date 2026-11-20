@@ -10,6 +10,7 @@
     { "source": "git-subdir", "url": "https://github.com/kurerere/devin-cloud-plugins.git", "path": "plugins/shadcn" },
     { "source": "git-subdir", "url": "https://github.com/kurerere/devin-cloud-plugins.git", "path": "plugins/archify" },
     { "source": "git-subdir", "url": "https://github.com/kurerere/devin-cloud-plugins.git", "path": "plugins/refine-requirements" },
-    { "source": "git-subdir", "url": "https://github.com/kurerere/devin-cloud-plugins.git", "path": "plugins/sylixos" }
+    { "source": "git-subdir", "url": "https://github.com/kurerere/devin-cloud-plugins.git", "path": "plugins/sylixos" },
+    { "source": "git-subdir", "url": "https://github.com/kurerere/devin-cloud-plugins.git", "path": "plugins/geist-admin" }
   ]
 }
