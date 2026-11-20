@@ -1,0 +1,6 @@
+{
+  "name": "shadcn",
+  "version": "0.1.0",
+  "description": "Vendored copy of the shadcn skill from shadcn-ui/ui, synced weekly by GitHub Action. Cloud-only.",
+  "platforms": ["cloud"]
+}

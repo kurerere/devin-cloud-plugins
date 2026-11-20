@@ -1,0 +1,6 @@
+{
+  "name": "modern-web-guidance",
+  "version": "0.1.0",
+  "description": "Vendored copy of the modern-web-guidance skill from GoogleChrome/modern-web-guidance, synced weekly by GitHub Action. Cloud-only.",
+  "platforms": ["cloud"]
+}

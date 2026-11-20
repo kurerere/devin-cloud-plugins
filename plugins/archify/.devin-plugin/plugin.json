@@ -1,0 +1,6 @@
+{
+  "name": "archify",
+  "version": "0.1.0",
+  "description": "Vendored copy of the archify skill from tt-a1i/archify, synced weekly by GitHub Action. Cloud-only.",
+  "platforms": ["cloud"]
+}

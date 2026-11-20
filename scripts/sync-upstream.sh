@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Re-vendor the skills that the cloud-only plugin ships as sub-plugins.
+# Each line: upstream_repo | path_in_repo | plugin_name
+set -euo pipefail
+
+ENTRIES=(
+  "GoogleChrome/modern-web-guidance|skills/modern-web-guidance|modern-web-guidance"
+  "shadcn-ui/ui|skills/shadcn|shadcn"
+  "tt-a1i/archify|archify|archify"
+  "kurerere/skills|skills/refine-requirements|refine-requirements"
+  "kurerere/skills|skills/sylixos|sylixos"
+)
+
+TMP=$(mktemp -d)
+trap 'rm -rf "$TMP"' EXIT
+
+for entry in "${ENTRIES[@]}"; do
+  IFS='|' read -r repo src name <<<"$entry"
+  dest="plugins/$name/skills/$name"
+  echo "== $name <- $repo:$src"
+  rm -rf "$TMP/$name"
+  git clone --depth 1 --filter=blob:none --sparse "https://github.com/$repo" "$TMP/$name" --quiet
+  git -C "$TMP/$name" sparse-checkout set "$src"
+  rm -rf "$dest"
+  mkdir -p "$(dirname "$dest")"
+  cp -r "$TMP/$name/$src" "$dest"
+done
+
+if git status --porcelain plugins/ | grep -q .; then
+  git add plugins/
+  git -c user.name="devin-cloud-sync" -c user.email="bot@users.noreply.github.com" \
+    commit -m "chore: sync vendored skills from upstream"
+  echo "CHANGES=1" >> "$GITHUB_ENV"
+else
+  echo "CHANGES=0" >> "$GITHUB_ENV"
+fi
