@@ -30,7 +30,11 @@ if git status --porcelain plugins/ | grep -q .; then
   git add plugins/
   git -c user.name="devin-cloud-sync" -c user.email="bot@users.noreply.github.com" \
     commit -m "chore: sync vendored skills from upstream"
-  echo "CHANGES=1" >> "$GITHUB_ENV"
+  CHANGES=1
 else
-  echo "CHANGES=0" >> "$GITHUB_ENV"
+  CHANGES=0
+fi
+echo "sync result: CHANGES=$CHANGES"
+if [ -n "${GITHUB_ENV:-}" ]; then
+  echo "CHANGES=$CHANGES" >> "$GITHUB_ENV"
 fi
