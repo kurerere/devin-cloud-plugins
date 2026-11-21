@@ -18,7 +18,6 @@ Personal Devin plugin bundle that loads **only in Devin cloud sessions** (`platf
 | archify | `tt-a1i/archify` (`archify/`) | vendored, synced weekly |
 | refine-requirements | `kurerere/skills` | vendored, synced weekly |
 | sylixos | `kurerere/skills` | vendored, synced weekly |
-| geist-admin | authored here (Vercel Geist tokens extracted from vercel.com/geist) | local |
 
 ## MCP servers
 
