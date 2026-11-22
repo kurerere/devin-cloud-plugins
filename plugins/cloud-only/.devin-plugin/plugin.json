@@ -6,7 +6,7 @@
     "cloud"
   ],
   "requiredPlugins": [
-    "backnotprop/pstack",
+    "kurerere/pstack",
     "pbakaus/impeccable",
     {
       "source": "git-subdir",

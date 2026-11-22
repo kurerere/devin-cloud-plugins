@@ -11,7 +11,7 @@ Personal Devin plugin bundle that loads **only in Devin cloud sessions** (`platf
 
 | Skill | Source | How it's included |
 |---|---|---|
-| pstack (all) | `backnotprop/pstack` | `requiredPlugins` — tracks upstream automatically |
+| pstack (all) | `kurerere/pstack` | `requiredPlugins` — tracks the fork's default branch (fork adds the Devin harness adapter) |
 | impeccable (all) | `pbakaus/impeccable` | `requiredPlugins` — tracks upstream automatically |
 | modern-web-guidance | `GoogleChrome/modern-web-guidance` | vendored, synced weekly |
 | shadcn | `shadcn-ui/ui` (`skills/shadcn`) | vendored, synced weekly |
