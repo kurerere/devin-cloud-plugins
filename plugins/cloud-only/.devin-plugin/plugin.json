@@ -32,6 +32,51 @@
       "source": "git-subdir",
       "url": "https://github.com/kurerere/devin-cloud-plugins.git",
       "path": "plugins/sylixos"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/deslop"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/find-skills"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/leanrea"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/migrate-radix-to-base"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/ui-sdk"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/vercel-composition-patterns"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/vercel-react-view-transitions"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/web-design-guidelines"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/writing-guidelines"
     }
   ]
 }

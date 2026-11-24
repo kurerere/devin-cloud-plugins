@@ -9,6 +9,15 @@ ENTRIES=(
   "tt-a1i/archify|archify|archify"
   "kurerere/skills|skills/refine-requirements|refine-requirements"
   "kurerere/skills|skills/sylixos|sylixos"
+  "cursor/plugins|cursor-team-kit/skills/deslop|deslop"
+  "vercel-labs/skills|skills/find-skills|find-skills"
+  "aicodeking/leanrea|leanrea|leanrea"
+  "shadcn-ui/ui|skills/migrate-radix-to-base|migrate-radix-to-base"
+  "vercel-labs/ui|packages/core/skills/ui-sdk|ui-sdk"
+  "vercel-labs/agent-skills|skills/composition-patterns|vercel-composition-patterns"
+  "vercel-labs/agent-skills|skills/react-view-transitions|vercel-react-view-transitions"
+  "vercel-labs/agent-skills|skills/web-design-guidelines|web-design-guidelines"
+  "vercel-labs/agent-skills|skills/writing-guidelines|writing-guidelines"
 )
 
 TMP=$(mktemp -d)
