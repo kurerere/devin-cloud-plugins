@@ -1,0 +1,8 @@
+{
+  "name": "ui-sdk",
+  "version": "0.1.0",
+  "description": "Vendored copy of the ui-sdk skill from vercel-labs/ui (packages/core/skills/ui-sdk), synced weekly by GitHub Action. Cloud-only.",
+  "platforms": [
+    "cloud"
+  ]
+}

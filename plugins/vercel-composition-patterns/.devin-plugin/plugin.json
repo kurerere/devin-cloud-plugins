@@ -1,0 +1,8 @@
+{
+  "name": "vercel-composition-patterns",
+  "version": "0.1.0",
+  "description": "Vendored copy of the vercel-composition-patterns skill from vercel-labs/agent-skills (skills/composition-patterns), synced weekly by GitHub Action. Cloud-only.",
+  "platforms": [
+    "cloud"
+  ]
+}

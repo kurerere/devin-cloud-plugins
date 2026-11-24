@@ -18,6 +18,15 @@ Personal Devin plugin bundle that loads **only in Devin cloud sessions** (`platf
 | archify | `tt-a1i/archify` (`archify/`) | vendored, synced weekly |
 | refine-requirements | `kurerere/skills` | vendored, synced weekly |
 | sylixos | `kurerere/skills` | vendored, synced weekly |
+| deslop | `cursor/plugins` (`cursor-team-kit/skills/deslop`) | vendored, synced weekly |
+| find-skills | `vercel-labs/skills` (`skills/find-skills`) | vendored, synced weekly |
+| leanrea | `aicodeking/leanrea` (`leanrea/`) | vendored, synced weekly |
+| migrate-radix-to-base | `shadcn-ui/ui` (`skills/migrate-radix-to-base`) | vendored, synced weekly |
+| ui-sdk | `vercel-labs/ui` (`packages/core/skills/ui-sdk`) | vendored, synced weekly |
+| vercel-composition-patterns | `vercel-labs/agent-skills` (`skills/composition-patterns`) | vendored, synced weekly |
+| vercel-react-view-transitions | `vercel-labs/agent-skills` (`skills/react-view-transitions`) | vendored, synced weekly |
+| web-design-guidelines | `vercel-labs/agent-skills` (`skills/web-design-guidelines`) | vendored, synced weekly |
+| writing-guidelines | `vercel-labs/agent-skills` (`skills/writing-guidelines`) | vendored, synced weekly |
 
 ## MCP servers
 
