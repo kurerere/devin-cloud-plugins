@@ -1,8 +1,5 @@
 {
   "name": "vercel-react-view-transitions",
   "version": "0.1.0",
-  "description": "Vendored copy of the vercel-react-view-transitions skill from vercel-labs/agent-skills (skills/react-view-transitions), synced weekly by GitHub Action. Cloud-only.",
-  "platforms": [
-    "cloud"
-  ]
+  "description": "Vendored copy of the vercel-react-view-transitions skill from vercel-labs/agent-skills (skills/react-view-transitions), synced weekly by GitHub Action."
 }

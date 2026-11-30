@@ -1,8 +1,5 @@
 {
   "name": "leanrea",
   "version": "0.1.0",
-  "description": "Vendored copy of the leanrea skill from aicodeking/leanrea (leanrea), synced weekly by GitHub Action. Cloud-only.",
-  "platforms": [
-    "cloud"
-  ]
+  "description": "Vendored copy of the leanrea skill from aicodeking/leanrea (leanrea), synced weekly by GitHub Action."
 }

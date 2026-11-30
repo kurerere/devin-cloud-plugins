@@ -1,0 +1,5 @@
+{
+  "name": "commit",
+  "version": "0.1.0",
+  "description": "Vendored copy of the commit skill from kurerere/skills (skills/commit), synced weekly by GitHub Action."
+}

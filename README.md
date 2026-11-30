@@ -1,10 +1,10 @@
 # devin-cloud-plugins
 
-Personal Devin plugin bundle that loads **only in Devin cloud sessions** (`platforms: ["cloud"]`) — never in Devin CLI or Devin Desktop.
+Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the CLI, and Devin Desktop.
 
 ## Layout
 
-- `plugins/cloud-only/` — the meta plugin to install. It carries `platforms: ["cloud"]`, a `.mcp.json` (context7 + playwright), and `requiredPlugins` that pull in everything below. Required plugins inherit the cloud-only restriction.
+- `plugins/cloud-only/` — the meta plugin to install. It carries a `.mcp.json` (context7 + playwright) and `requiredPlugins` that pull in everything below.
 - `plugins/<name>/` — vendored skills where upstream ships more than wanted, so they're wrapped as individual sub-plugins.
 
 ## Skills
@@ -18,6 +18,8 @@ Personal Devin plugin bundle that loads **only in Devin cloud sessions** (`platf
 | archify | `tt-a1i/archify` (`archify/`) | vendored, synced weekly |
 | refine-requirements | `kurerere/skills` | vendored, synced weekly |
 | sylixos | `kurerere/skills` | vendored, synced weekly |
+| commit | `kurerere/skills` | vendored, synced weekly |
+| deep-research | `google-gemini/demolab` (`skills/deep-research`) | vendored, synced weekly |
 | deslop | `cursor/plugins` (`cursor-team-kit/skills/deslop`) | vendored, synced weekly |
 | find-skills | `vercel-labs/skills` (`skills/find-skills`) | vendored, synced weekly |
 | leanrea | `aicodeking/leanrea` (`leanrea/`) | vendored, synced weekly |

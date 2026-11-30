@@ -1,0 +1,5 @@
+{
+  "name": "deep-research",
+  "version": "0.1.0",
+  "description": "Vendored copy of the deep-research skill from google-gemini/demolab (skills/deep-research), synced weekly by GitHub Action."
+}

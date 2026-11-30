@@ -1,8 +1,5 @@
 {
   "name": "writing-guidelines",
   "version": "0.1.0",
-  "description": "Vendored copy of the writing-guidelines skill from vercel-labs/agent-skills (skills/writing-guidelines), synced weekly by GitHub Action. Cloud-only.",
-  "platforms": [
-    "cloud"
-  ]
+  "description": "Vendored copy of the writing-guidelines skill from vercel-labs/agent-skills (skills/writing-guidelines), synced weekly by GitHub Action."
 }

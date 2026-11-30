@@ -1,10 +1,7 @@
 {
   "name": "cloud-only",
   "version": "0.1.0",
-  "description": "Personal skill + MCP bundle that only loads in Devin cloud sessions. Requires upstream plugins (auto-tracking their default branch) plus vendored sub-plugins synced weekly from upstream.",
-  "platforms": [
-    "cloud"
-  ],
+  "description": "Personal skill + MCP bundle. Requires upstream plugins (auto-tracking their default branch) plus vendored sub-plugins synced weekly from upstream.",
   "requiredPlugins": [
     "kurerere/pstack",
     "pbakaus/impeccable",
@@ -77,6 +74,16 @@
       "source": "git-subdir",
       "url": "https://github.com/kurerere/devin-cloud-plugins.git",
       "path": "plugins/writing-guidelines"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/commit"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/deep-research"
     }
   ]
 }

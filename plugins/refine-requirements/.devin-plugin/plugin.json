@@ -1,6 +1,5 @@
 {
   "name": "refine-requirements",
   "version": "0.1.0",
-  "description": "Vendored copy of the refine-requirements skill from kurerere/skills, synced weekly by GitHub Action. Cloud-only.",
-  "platforms": ["cloud"]
+  "description": "Vendored copy of the refine-requirements skill from kurerere/skills, synced weekly by GitHub Action."
 }
