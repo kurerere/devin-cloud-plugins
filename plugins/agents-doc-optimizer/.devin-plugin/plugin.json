@@ -1,0 +1,5 @@
+{
+  "name": "agents-doc-optimizer",
+  "version": "0.1.0",
+  "description": "Vendored copy of the agents-doc-optimizer skill from kurerere/skills, synced weekly by GitHub Action."
+}

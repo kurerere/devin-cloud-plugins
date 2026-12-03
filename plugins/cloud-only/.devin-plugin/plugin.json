@@ -23,6 +23,11 @@
     {
       "source": "git-subdir",
       "url": "https://github.com/kurerere/devin-cloud-plugins.git",
+      "path": "plugins/agents-doc-optimizer"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/kurerere/devin-cloud-plugins.git",
       "path": "plugins/refine-requirements"
     },
     {
