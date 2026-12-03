@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Re-vendor the skills that the cloud-only plugin ships as sub-plugins.
+# Re-vendor the skills that the global meta plugin ships as sub-plugins.
 # Each line: upstream_repo | path_in_repo | plugin_name
 set -euo pipefail
 

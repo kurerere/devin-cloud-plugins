@@ -1,7 +1,7 @@
 {
   "name": "cloud-only",
   "version": "0.1.0",
-  "description": "Personal skill + MCP bundle. Requires upstream plugins (auto-tracking their default branch) plus vendored sub-plugins synced weekly from upstream.",
+  "description": "Personal global skill + MCP bundle for cloud and local sessions. Requires upstream plugins (auto-tracking their default branch) plus vendored sub-plugins synced weekly from upstream.",
   "requiredPlugins": [
     "kurerere/pstack",
     "pbakaus/impeccable",

@@ -4,7 +4,7 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 
 ## Layout
 
-- `plugins/cloud-only/` — the meta plugin to install. It carries a `.mcp.json` (context7 + playwright) and `requiredPlugins` that pull in everything below.
+- `plugins/cloud-only/` — the global meta plugin to install. The directory name is historical: the plugin has no `platforms` restriction and loads in both cloud and local sessions. It carries a `.mcp.json` (context7 + playwright) and `requiredPlugins` that pull in everything below.
 - `plugins/<name>/` — vendored skills where upstream ships more than wanted, so they're wrapped as individual sub-plugins.
 
 ## Skills
@@ -37,8 +37,8 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 
 ## Upstream tracking
 
-- Plugins pulled via `requiredPlugins` re-fetch their tracked branch every time a cloud session starts — upstream updates land automatically.
-- Vendored skills are refreshed by `.github/workflows/sync-upstream.yml` (weekly + manual `workflow_dispatch`). Since cloud sessions fetch the plugin repo at session start, a sync commit becomes visible to new sessions immediately.
+- Plugins pulled via `requiredPlugins` re-fetch their tracked branch when a new session starts — upstream updates land automatically.
+- Vendored skills are refreshed by `.github/workflows/sync-upstream.yml` (weekly + manual `workflow_dispatch`). Since sessions fetch the plugin repo at session start, a sync commit becomes visible to new cloud and local sessions immediately.
 
 ## Install
 
