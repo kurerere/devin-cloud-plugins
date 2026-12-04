@@ -35,6 +35,10 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 
 `context7` (remote HTTP) and `playwright` (`npx @playwright/mcp@latest`), declared in `plugins/ku-devin-plugins/.mcp.json`.
 
+## Devin Cloud orchestration
+
+`plugins/ku-devin-plugins/rules/devin-cloud-orchestration.md` adapts pstack/Cursor-style fan-out to Devin Cloud: substantial parallel or staged work uses native `run_workflow` orchestration instead of flattening everything into local subagents, while small delegations still use `run_subagent`. It also records the safeguards for separate-VM quota use and explicitly approved shared-VM subagents.
+
 ## Upstream tracking
 
 - Plugins pulled via `requiredPlugins` re-fetch their tracked branch when a new session starts — upstream updates land automatically.
