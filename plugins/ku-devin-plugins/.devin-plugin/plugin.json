@@ -1,5 +1,5 @@
 {
-  "name": "cloud-only",
+  "name": "ku-devin-plugins",
   "version": "0.1.0",
   "description": "Personal global skill + MCP bundle for cloud and local sessions. Requires upstream plugins (auto-tracking their default branch) plus vendored sub-plugins synced weekly from upstream.",
   "requiredPlugins": [

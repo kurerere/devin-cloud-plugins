@@ -4,7 +4,7 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 
 ## Layout
 
-- `plugins/cloud-only/` — the global meta plugin to install. The directory name is historical: the plugin has no `platforms` restriction and loads in both cloud and local sessions. It carries a `.mcp.json` (context7 + playwright) and `requiredPlugins` that pull in everything below.
+- `plugins/ku-devin-plugins/` — the global meta plugin to install. The plugin has no `platforms` restriction and loads in both cloud and local sessions. It carries a `.mcp.json` (context7 + playwright) and `requiredPlugins` that pull in everything below.
 - `plugins/<name>/` — vendored skills where upstream ships more than wanted, so they're wrapped as individual sub-plugins.
 
 ## Skills
@@ -33,7 +33,7 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 
 ## MCP servers
 
-`context7` (remote HTTP) and `playwright` (`npx @playwright/mcp@latest`), declared in `plugins/cloud-only/.mcp.json`.
+`context7` (remote HTTP) and `playwright` (`npx @playwright/mcp@latest`), declared in `plugins/ku-devin-plugins/.mcp.json`.
 
 ## Upstream tracking
 
@@ -42,8 +42,8 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 
 ## Install
 
-Install the meta plugin in Devin: **Customize → Plugins → Add plugin → From repository**, pointing at `plugins/cloud-only` in this repo, or:
+Install the meta plugin in Devin: **Customize → Plugins → Add plugin → From repository**, pointing at `plugins/ku-devin-plugins` in this repo, or:
 
 ```bash
-devin plugins install kurerere/devin-cloud-plugins#plugins/cloud-only
+devin plugins install kurerere/devin-cloud-plugins#plugins/ku-devin-plugins
 ```
