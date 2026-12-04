@@ -37,7 +37,7 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 
 ## Devin Cloud orchestration
 
-`plugins/ku-devin-plugins/rules/devin-cloud-orchestration.md` adapts pstack/Cursor-style fan-out to Devin Cloud: substantial parallel or staged work uses native `run_workflow` orchestration instead of flattening everything into local subagents, while small delegations still use `run_subagent`. It also records the safeguards for separate-VM quota use and explicitly approved shared-VM subagents.
+`plugins/ku-devin-plugins/rules/devin-cloud-orchestration.md` adapts natural-language parallel requests and pstack/Cursor-style fan-out to Devin Cloud: substantial parallel or staged work uses native `run_workflow` orchestration instead of flattening everything into local subagents, while small delegations still use `run_subagent`. It also records the safeguards for separate-VM quota use and explicitly approved shared-VM subagents.
 
 ## Upstream tracking
 
