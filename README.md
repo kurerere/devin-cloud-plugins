@@ -16,7 +16,6 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 | modern-web-guidance | `GoogleChrome/modern-web-guidance` | vendored, synced weekly |
 | shadcn | `shadcn-ui/ui` (`skills/shadcn`) | vendored, synced weekly |
 | archify | `tt-a1i/archify` (`archify/`) | vendored, synced weekly |
-| agents-doc-optimizer | `kurerere/skills` | vendored, synced weekly |
 | refine-requirements | `kurerere/skills` | vendored, synced weekly |
 | sylixos | `kurerere/skills` | vendored, synced weekly |
 | commit | `kurerere/skills` | vendored, synced weekly |

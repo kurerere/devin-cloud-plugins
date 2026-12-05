@@ -7,7 +7,6 @@ ENTRIES=(
   "GoogleChrome/modern-web-guidance|skills/modern-web-guidance|modern-web-guidance"
   "shadcn-ui/ui|skills/shadcn|shadcn"
   "tt-a1i/archify|archify|archify"
-  "kurerere/skills|skills/agents-doc-optimizer|agents-doc-optimizer"
   "kurerere/skills|skills/commit|commit"
   "kurerere/skills|skills/refine-requirements|refine-requirements"
   "kurerere/skills|skills/sylixos|sylixos"
