@@ -11,7 +11,7 @@ Personal Devin plugin bundle that loads everywhere — Devin cloud sessions, the
 
 | Skill | Source | How it's included |
 |---|---|---|
-| pstack (all) | `kurerere/pstack` | `requiredPlugins` — tracks the fork's default branch (fork adds the Devin harness adapter) |
+| pstack (all) | `kurerere/plugins` (`harness/pstack/devin`) | `requiredPlugins` — tracks `main` of the fork's generated Devin harness tree |
 | impeccable (all) | `pbakaus/impeccable` | `requiredPlugins` — tracks upstream automatically |
 | modern-web-guidance | `GoogleChrome/modern-web-guidance` | vendored, synced weekly |
 | shadcn | `shadcn-ui/ui` (`skills/shadcn`) | vendored, synced weekly |
